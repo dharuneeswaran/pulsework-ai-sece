@@ -1,0 +1,135 @@
+.workspace-switcher {
+  display: grid;
+  gap: 8px;
+  max-width: 440px;
+  color: #4a3b17;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+.workspace-switcher__label {
+  display: block;
+  margin-bottom: 6px;
+  color: #755c1f;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.workspace-switcher__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.workspace-switcher__select,
+.workspace-switcher__input {
+  min-width: 0;
+  flex: 1;
+  border: 1px solid #e4ce8d;
+  border-radius: 8px;
+  background: #fffdf6;
+  color: inherit;
+  font: inherit;
+  padding: 10px 12px;
+}
+
+.workspace-switcher__select:focus,
+.workspace-switcher__input:focus {
+  border-color: #c9a83d;
+  outline: 2px solid #f5e8b8;
+  outline-offset: 1px;
+}
+
+.workspace-switcher__hint {
+  margin: 8px 0 0;
+  color: #776a45;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.workspace-switcher__create-button,
+.workspace-switcher__cancel-button {
+  border: 1px solid #d8bd62;
+  border-radius: 8px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  padding: 10px 14px;
+}
+
+.workspace-switcher__create-button {
+  background: #f3dfa0;
+  color: #51420e;
+}
+
+.workspace-switcher__create-button:hover:not(:disabled) {
+  background: #ead17b;
+}
+
+.workspace-switcher__create-button:disabled,
+.workspace-switcher__cancel-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.workspace-switcher__cancel-button {
+  border: 1px solid #e4ce8d;
+  background: #fffdf6;
+  color: #66521b;
+}
+
+.workspace-switcher__error {
+  margin: 0;
+  color: #a32028;
+  font-size: 0.875rem;
+}
+
+.workspace-switcher__backdrop {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgb(25 20 16 / 55%);
+  padding: 16px;
+}
+
+.workspace-switcher__dialog {
+  width: min(100%, 440px);
+  border: 1px solid #e8d797;
+  border-radius: 14px;
+  background: #fff9e7;
+  box-shadow: 0 20px 60px rgb(0 0 0 / 20%);
+  padding: 22px;
+}
+
+.workspace-switcher__dialog-header,
+.workspace-switcher__dialog-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.workspace-switcher__dialog-header {
+  margin-bottom: 20px;
+}
+
+.workspace-switcher__dialog-header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.workspace-switcher__close {
+  border: 0;
+  background: transparent;
+  color: #66521b;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.workspace-switcher__dialog-actions {
+  justify-content: flex-end;
+  margin-top: 20px;
+}

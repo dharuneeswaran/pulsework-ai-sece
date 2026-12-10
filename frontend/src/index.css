@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+html {
+  min-width: 320px;
+  background: #fff7d9;
+}
+
+body {
+  margin: 0;
+  background: #fff7d9;
+  color: #493b19;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  background: #fff7d9;
+}
+
+[class~="bg-[#fffdf8]"],
+[class~="bg-[#fffaf0]"],
+[class~="bg-[#fff8e9]"],
+[class~="bg-[#fff7df]"],
+[class~="bg-[#fffdf6]"],
+[class~="bg-[#f7f9fc]"] {
+  background-color: #fff7d9;
+}
+
+[class~="bg-white"] {
+  background-color: #fffdf3;
+}
+
+[class~="bg-[#e8eef6]"] {
+  background-color: #f4e7b6;
+}
+
+[class~="bg-[#8f252b]"],
+[class~="bg-[#701b20]"],
+[class~="bg-[#7f1d24]"],
+[class~="bg-[#233f61]"],
+[class~="hover:bg-[#701b20]"]:hover {
+  background-color: #ecd782;
+  color: #4b3b12;
+}
+
+[class~="text-white"] {
+  color: #4b3b12;
+}
+
+[class~="text-[#812329]"],
+[class~="text-[#8f252b]"],
+[class~="text-[#233f61]"] {
+  color: #654d13;
+}
+
+[class~="hover:bg-[#f5e8c9]"]:hover {
+  background-color: #f4e7b6;
+}
+
+[class~="border-[#eadfc7]"],
+[class~="border-[#dfd2ba]"],
+[class~="border-[#e5d4ad]"],
+[class~="border-slate-200"] {
+  border-color: #e8d797;
+}

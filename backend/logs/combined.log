@@ -1,0 +1,571 @@
+{"level":"info","message":"MongoDB connected","timestamp":"2026-12-08T04:30:23.798Z"}
+{"level":"info","message":"API running","timestamp":"2026-12-08T04:30:23.824Z","url":"http://localhost:3000"}
+{"level":"info","message":"MongoDB connected","timestamp":"2026-12-08T04:30:29.077Z"}
+{"level":"info","message":"API running","timestamp":"2026-12-08T04:30:29.093Z","url":"http://localhost:3000"}
+{"level":"info","message":"MongoDB connected","timestamp":"2026-12-08T04:31:17.735Z"}
+{"level":"info","message":"API running","timestamp":"2026-12-08T04:31:17.751Z","url":"http://localhost:3000"}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:31:37.955Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T04:31:37.963Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:42:11.947Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T04:42:11.958Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T04:43:43.350Z'
+}
+{
+  method: 'GET',
+  path: '/api/workspace/',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T04:43:43.358Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T04:43:43.507Z'
+}
+{
+  method: 'GET',
+  path: '/api/workspace/6b151df44d2298417be2b4ce',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T04:43:43.508Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:49:53.402Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T04:49:53.412Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T04:52:40.690Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T04:52:40.712Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T04:53:25.199Z'
+}
+{
+  method: 'GET',
+  path: '/api/health',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T04:53:25.203Z'
+}
+{
+  method: 'GET',
+  path: '/favicon.ico',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T04:53:25.294Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T05:18:41.133Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T05:18:41.151Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T05:19:33.877Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T05:19:33.888Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T09:03:42.565Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T09:03:42.572Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T09:03:44.840Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T09:03:44.854Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T09:36:32.887Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T09:36:32.895Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T09:36:48.966Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T09:36:48.967Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T09:36:52.118Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T09:36:52.144Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T09:37:14.774Z'
+}
+{
+  method: 'GET',
+  path: '/api/tasks',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T09:37:14.776Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T09:37:14.833Z'
+}
+{
+  method: 'GET',
+  path: '/api/workspace/',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T09:37:14.836Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T09:37:15.007Z'
+}
+{
+  method: 'GET',
+  path: '/api/tasks',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T09:37:15.008Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T10:06:21.415Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T10:06:21.433Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T10:06:22.978Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T10:06:22.995Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T10:06:33.158Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T10:06:33.159Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T10:06:34.529Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T10:06:34.532Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T10:06:43.478Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T10:06:43.480Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T10:06:49.299Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T10:06:49.300Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T10:06:49.540Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T10:06:49.542Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T10:07:12.389Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T10:07:12.398Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T10:07:21.096Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T10:07:21.098Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T10:09:27.687Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T10:09:27.717Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T10:09:34.747Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T10:09:34.750Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T10:09:39.667Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T10:09:39.674Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T10:11:45.682Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/register',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T10:11:45.688Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T10:12:04.442Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T10:12:04.444Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T17:18:27.328Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T17:18:27.349Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T17:18:28.896Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T17:18:28.902Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:19:09.748Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:19:09.749Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:19:11.949Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:19:11.950Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:21:02.471Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:21:02.474Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T17:22:06.997Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T17:22:07.017Z'
+}
+{
+  message: 'MongoDB connected',
+  level: 'info',
+  timestamp: '2026-12-08T17:22:21.432Z'
+}
+{
+  url: 'http://localhost:3000',
+  level: 'info',
+  message: 'API running',
+  timestamp: '2026-12-08T17:22:21.448Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:23:05.100Z'
+}
+{
+  method: 'POST',
+  path: '/api/auth/login',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:23:05.102Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:23:05.330Z'
+}
+{
+  method: 'GET',
+  path: '/api/tasks',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:23:05.330Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:23:05.340Z'
+}
+{
+  method: 'GET',
+  path: '/api/workspace/',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:23:05.342Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:23:05.413Z'
+}
+{
+  method: 'GET',
+  path: '/api/tasks',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:23:05.414Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:23:09.538Z'
+}
+{
+  method: 'GET',
+  path: '/api/user',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:23:09.539Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:23:11.733Z'
+}
+{
+  method: 'GET',
+  path: '/api/workspace/6b151df44d2298417be2b4ce',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:23:11.735Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:23:13.359Z'
+}
+{
+  method: 'GET',
+  path: '/api/tasks',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:23:13.362Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:23:14.385Z'
+}
+{
+  method: 'GET',
+  path: '/api/user',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:23:14.386Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:23:16.000Z'
+}
+{
+  method: 'GET',
+  path: '/api/tasks',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:23:16.002Z'
+}
+{
+  message: 'Internal API',
+  level: 'info',
+  timestamp: '2026-12-08T17:24:52.725Z'
+}
+{
+  method: 'GET',
+  path: '/api/workspace/6b151df44d2298417be2b4ce',
+  level: 'info',
+  message: 'Received request',
+  timestamp: '2026-12-08T17:24:52.728Z'
+}
