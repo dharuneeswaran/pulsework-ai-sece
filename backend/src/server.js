@@ -96,7 +96,7 @@ handleSocket(io);
 workspaceHandler(io);
 
 
-mongoose.connect(process.env.MONGODB_URI).then(()=>{
+mongoose.connect(process.env.MONGO_URI).then(()=>{
     logger.info("MongoDB connected");
     httpServer.listen(3000, () =>{
         logger.info("API running", { url: "http://localhost:3000" });

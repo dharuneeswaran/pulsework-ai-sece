@@ -2,6 +2,8 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
+const backendTarget = process.env.API_PROXY_TARGET || 'http://localhost:3000'
+
 export default defineConfig({
   plugins: [
     react(),
@@ -9,9 +11,9 @@ export default defineConfig({
   ],
   server: {
     proxy: {
-      "/api": "http://localhost:3000",
+      "/api": backendTarget,
       "/socket.io": {
-        target: "http://localhost:3000",
+        target: backendTarget,
         ws: true,
       },
     },

@@ -1,0 +1,19 @@
+services:
+  frontend:
+    build:
+      context: ./frontend
+    container_name: pulseworks-frontend
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "8080:80"
+
+  backend:
+    profiles: ["docker-backend"]
+    build:
+      context: ./backend
+    container_name: pulseworks-backend
+    env_file:
+      - ./backend/.env
+    ports:
+      - "3000:3000"

@@ -1,0 +1,18 @@
+{
+  "scripts": {
+    "dev": "npm run dev:frontend",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.9",
+    "@tailwindcss/vite": "^4.3.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.92.0",
+    "react-router": "^8.5.3",
+    "socket.io-client": "^4.8.4",
+    "tailwindcss": "^4.3.5",
+    "zod": "^4.6.7"
+  }
+}
