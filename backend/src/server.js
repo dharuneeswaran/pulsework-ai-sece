@@ -98,8 +98,9 @@ workspaceHandler(io);
 
 mongoose.connect(process.env.MONGO_URI).then(()=>{
     logger.info("MongoDB connected");
-    httpServer.listen(3000, () =>{
-        logger.info("API running", { url: "http://localhost:3000" });
+    const port = Number(process.env.PORT) || 3000;
+    httpServer.listen(port, () =>{
+        logger.info("API running", { port });
    });
 }).catch((error)=>{
     logger.error("Could not start the application", {
