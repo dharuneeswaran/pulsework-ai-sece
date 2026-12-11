@@ -5,6 +5,11 @@ on:
     branches:
       - main
 
+
+env:
+  MONGO_URI: mongodb+srv://dharuneeswaranr2025cse_db_user:dharun123@cluster0.ox6mbrz.mongodb.net/pulseworks-ai
+  JWT_SECRET: some-random-long-string
+
 jobs:
   backend-test:
     runs-on: ubuntu-latest
