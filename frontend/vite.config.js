@@ -4,9 +4,10 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '')
-  const backendTarget =
-    /^https?:\/\//.test(env.VITE_API_URL || '')
-      ? env.VITE_API_URL
+  const apiUrl = env.VITE_API_URL || '/api'
+  const configuredTarget =
+    /^https?:\/\//.test(apiUrl)
+      ? apiUrl.replace(/\/api\/?$/, '')
       : env.API_PROXY_TARGET || 'http://127.0.0.1:3000'
 
   return {
@@ -16,9 +17,9 @@ export default defineConfig(({ mode }) => {
     ],
     server: {
       proxy: {
-        "/api": backendTarget,
+        "/api": configuredTarget,
         "/socket.io": {
-          target: backendTarget,
+          target: configuredTarget,
           ws: true,
         },
       },
