@@ -1,6 +1,5 @@
 import axios from "axios";
-
-const apiBaseUrl = (import.meta.env.VITE_API_URL || "/api").replace(/\/+$/, "");
+import apiBaseUrl from "../apiBaseUrl";
 
 const workspaceApi = axios.create({
   baseURL: `${apiBaseUrl}/workspace`,
