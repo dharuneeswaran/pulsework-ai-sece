@@ -3,13 +3,12 @@ services:
     build:
       context: ./frontend
     container_name: pulseworks-frontend
-    extra_hosts:
-      - "host.docker.internal:host-gateway"
+    depends_on:
+      - backend
     ports:
       - "8080:80"
 
   backend:
-    profiles: ["docker-backend"]
     build:
       context: ./backend
     container_name: pulseworks-backend
